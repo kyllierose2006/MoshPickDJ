@@ -1,0 +1,6 @@
+C:\Users\My PC\source\repos\MoshPickDJ\obj\Debug\net8.0-windows\MoshPickDJ.Program.resources
+C:\Users\My PC\source\repos\MoshPickDJ\obj\Debug\net8.0-windows\MoshPickDJ.csproj.GenerateResource.cache
+C:\Users\My PC\source\repos\MoshPickDJ\obj\Debug\net8.0-windows\MoshPickDJ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\My PC\source\repos\MoshPickDJ\obj\Debug\net8.0-windows\MoshPickDJ.AssemblyInfoInputs.cache
+C:\Users\My PC\source\repos\MoshPickDJ\obj\Debug\net8.0-windows\MoshPickDJ.AssemblyInfo.cs
+C:\Users\My PC\source\repos\MoshPickDJ\obj\Debug\net8.0-windows\MoshPickDJ.csproj.CoreCompileInputs.cache
